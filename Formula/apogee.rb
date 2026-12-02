@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.36.0"
+  version "0.37.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.36.0/apogee_0.36.0_darwin_arm64.tar.gz"
-      sha256 "4d81c7d4743315d66a348ae56e7790ec463d352c5310ccdda5a0e1518978bf5f"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_darwin_arm64.tar.gz"
+      sha256 "547546871d4e4e56a6085b473950f8db574406ed32331717f413f80805eebe04"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.36.0/apogee_0.36.0_darwin_amd64.tar.gz"
-      sha256 "4305f36f5a144d5f6e2bf50d27e1b49335c84fafdfd5f5f7cb07f3e33cd5a4ba"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_darwin_amd64.tar.gz"
+      sha256 "772a7d190c6761f32deb28c6f0737b63199d2e86905afcffde6a45325c31d0fd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.36.0/apogee_0.36.0_linux_arm64.tar.gz"
-      sha256 "9cde72af562c3dbca9c7f96190d2ca4a3cff630734d18f91194cd7358adf8819"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_linux_arm64.tar.gz"
+      sha256 "b3b31fb9bebb64d0fe6de536a8fbacfba38fa4ef87fcab6798a063840c81154f"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.36.0/apogee_0.36.0_linux_amd64.tar.gz"
-      sha256 "1cb0fae2ab0b635d8104497512d9b2a3ec366b13a04be47949830ae36099b9c9"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_linux_amd64.tar.gz"
+      sha256 "23d1044932fcd3f365721ada2432573843ce7524153cae70051b3fa91cddaf7d"
     end
   end
 
