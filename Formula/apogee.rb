@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.37.0"
+  version "0.37.1"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_darwin_arm64.tar.gz"
-      sha256 "547546871d4e4e56a6085b473950f8db574406ed32331717f413f80805eebe04"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_darwin_arm64.tar.gz"
+      sha256 "09186c92021647b4a7aa5683bac7b82b2bb5f075353c3f524d6730ace1744099"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_darwin_amd64.tar.gz"
-      sha256 "772a7d190c6761f32deb28c6f0737b63199d2e86905afcffde6a45325c31d0fd"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_darwin_amd64.tar.gz"
+      sha256 "5f80a5aa3fdf134e5389499e5a72889d5ca4950edffb8d3abd1cf3737c00f157"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_linux_arm64.tar.gz"
-      sha256 "b3b31fb9bebb64d0fe6de536a8fbacfba38fa4ef87fcab6798a063840c81154f"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_linux_arm64.tar.gz"
+      sha256 "c233fbdaf13e095ae87ca78d4261ab8ea217162f72def5b2b3f546d96345b29c"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.0/apogee_0.37.0_linux_amd64.tar.gz"
-      sha256 "23d1044932fcd3f365721ada2432573843ce7524153cae70051b3fa91cddaf7d"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_linux_amd64.tar.gz"
+      sha256 "89d6dacdbeda822a116a6eebd9d7e9d2ab22f8a6f363ac24796d29259ba318a7"
     end
   end
 
