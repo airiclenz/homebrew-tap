@@ -3,7 +3,7 @@
 class LlamaLauncher < Formula
   desc "CLI tool for managing local LLM servers (llama.cpp, Ollama, LM Studio, Splash)"
   homepage "https://github.com/airiclenz/llama-launcher"
-  version "1.10.0"
+  version "1.11.0"
   license "MIT"
 
   # Installs the prebuilt binaries for this platform rather than compiling, so no Go
@@ -11,23 +11,23 @@ class LlamaLauncher < Formula
   # one `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.10.0/llama-launcher_1.10.0_darwin_arm64.tar.gz"
-      sha256 "f88a0f59a325da395923894ba03a1fbe61747b039370d55032fc9fa30b215d7a"
+      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.11.0/llama-launcher_1.11.0_darwin_arm64.tar.gz"
+      sha256 "3c84b9e0e00b6448723160beb14b9ed9abe5c7d4bbe7785a10a5a74d8d11683b"
     end
     on_intel do
-      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.10.0/llama-launcher_1.10.0_darwin_amd64.tar.gz"
-      sha256 "8e0ff588111387d0a8fb2d88eea2930d2c163e8181240d7a3fb383859c775a46"
+      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.11.0/llama-launcher_1.11.0_darwin_amd64.tar.gz"
+      sha256 "bc6043e3cc7ebea08c15c013f1573651bf7a852e58d1b1b4f022afdafc87c1fe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.10.0/llama-launcher_1.10.0_linux_arm64.tar.gz"
-      sha256 "f8ba55b8557d18a10a6d04168872877387acdef3d20febc6825ffe587edf8e00"
+      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.11.0/llama-launcher_1.11.0_linux_arm64.tar.gz"
+      sha256 "0ead900d20870a8a9dc8841b7371aa021c4a9cd5a0dc6744dc3d3089821c2581"
     end
     on_intel do
-      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.10.0/llama-launcher_1.10.0_linux_amd64.tar.gz"
-      sha256 "da9cd36609bf6f9b071512ff1fc794dcec9c64be7e3327d0090d1971d9696ca9"
+      url "https://github.com/airiclenz/llama-launcher/releases/download/v1.11.0/llama-launcher_1.11.0_linux_amd64.tar.gz"
+      sha256 "8aaf01eef9f7149c48c78ac8026659a7caea332649b222f21140f53eec40efb7"
     end
   end
 
