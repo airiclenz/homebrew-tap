@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.37.1"
+  version "0.37.2"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_darwin_arm64.tar.gz"
-      sha256 "09186c92021647b4a7aa5683bac7b82b2bb5f075353c3f524d6730ace1744099"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_darwin_arm64.tar.gz"
+      sha256 "bc842679c1acb565c69a5cfbef255e1ad2191a309f309317cf1f800f0d29ab4d"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_darwin_amd64.tar.gz"
-      sha256 "5f80a5aa3fdf134e5389499e5a72889d5ca4950edffb8d3abd1cf3737c00f157"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_darwin_amd64.tar.gz"
+      sha256 "6756f480b75b887b1f572806d85e7d27428196693ed8873038f3cb8aadd6c709"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_linux_arm64.tar.gz"
-      sha256 "c233fbdaf13e095ae87ca78d4261ab8ea217162f72def5b2b3f546d96345b29c"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_linux_arm64.tar.gz"
+      sha256 "aabfcac08213381d4c5bf57c85b10d2500722a6fe1514a0755d5a0125a7811ac"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.1/apogee_0.37.1_linux_amd64.tar.gz"
-      sha256 "89d6dacdbeda822a116a6eebd9d7e9d2ab22f8a6f363ac24796d29259ba318a7"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_linux_amd64.tar.gz"
+      sha256 "0fc1c49b477f35fb445b596797aeca7d406a275b0ee716a209ed6a8320f3a6f6"
     end
   end
 
