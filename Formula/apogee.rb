@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.37.2"
+  version "0.38.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_darwin_arm64.tar.gz"
-      sha256 "bc842679c1acb565c69a5cfbef255e1ad2191a309f309317cf1f800f0d29ab4d"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_darwin_arm64.tar.gz"
+      sha256 "a8dfead38a0c445930a12511ebf1f657c9881b611d9d6edba120bb38fbcaf8b7"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_darwin_amd64.tar.gz"
-      sha256 "6756f480b75b887b1f572806d85e7d27428196693ed8873038f3cb8aadd6c709"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_darwin_amd64.tar.gz"
+      sha256 "b3e2b9c565432370e4e43560282c07ee66e55f04fbd5e636a40e02fe6584855f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_linux_arm64.tar.gz"
-      sha256 "aabfcac08213381d4c5bf57c85b10d2500722a6fe1514a0755d5a0125a7811ac"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_linux_arm64.tar.gz"
+      sha256 "58d60c74a9a4f0d2b6c9eedf7370efd84e5e403a1873de2cc89631924b63fb1f"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.37.2/apogee_0.37.2_linux_amd64.tar.gz"
-      sha256 "0fc1c49b477f35fb445b596797aeca7d406a275b0ee716a209ed6a8320f3a6f6"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_linux_amd64.tar.gz"
+      sha256 "65de9e85125dcef8467e39f749e8bbcb6caa8ba1435ff18bed3a979c658a9d96"
     end
   end
 
