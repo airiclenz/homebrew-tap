@@ -1,8 +1,8 @@
 class ScreenTransit < Formula
   desc "Bluetooth-triggered monitor input switcher for macOS"
   homepage "https://github.com/airiclenz/screen-transit"
-  url "https://github.com/airiclenz/screen-transit/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "6ac4130e552d453d0d4363e83ccaaca84ccf6ac5bb155a9940d13b573321c62e"
+  url "https://github.com/airiclenz/screen-transit/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "b01527f7080c3770c8ef1881b7a4185bb7b8c788b7abc308e1d25727a5877431"
   license "MIT"
 
   depends_on :macos
