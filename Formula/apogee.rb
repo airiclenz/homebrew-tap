@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.38.0"
+  version "0.38.1"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_darwin_arm64.tar.gz"
-      sha256 "a8dfead38a0c445930a12511ebf1f657c9881b611d9d6edba120bb38fbcaf8b7"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_darwin_arm64.tar.gz"
+      sha256 "3f4b01432a363f3185f6849705d7c0aac2ec12e9e62199cc6677e7b98402cadd"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_darwin_amd64.tar.gz"
-      sha256 "b3e2b9c565432370e4e43560282c07ee66e55f04fbd5e636a40e02fe6584855f"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_darwin_amd64.tar.gz"
+      sha256 "0b39b40eb2cff448f3f1fac12cf91da1345ea078832f8c7772370e041cd57d8a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_linux_arm64.tar.gz"
-      sha256 "58d60c74a9a4f0d2b6c9eedf7370efd84e5e403a1873de2cc89631924b63fb1f"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_linux_arm64.tar.gz"
+      sha256 "8e4f0e506d2bd17140388b45cb028c2b3b27626cbbc9575bb731314158f9ea07"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.0/apogee_0.38.0_linux_amd64.tar.gz"
-      sha256 "65de9e85125dcef8467e39f749e8bbcb6caa8ba1435ff18bed3a979c658a9d96"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_linux_amd64.tar.gz"
+      sha256 "cf5fde25192c53d08ee2ad9c364221ec779cf487ab2551904b0581627d06129f"
     end
   end
 
