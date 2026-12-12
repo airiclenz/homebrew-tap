@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.38.1"
+  version "0.39.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_darwin_arm64.tar.gz"
-      sha256 "3f4b01432a363f3185f6849705d7c0aac2ec12e9e62199cc6677e7b98402cadd"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_darwin_arm64.tar.gz"
+      sha256 "ae1bc37217bd4ae24849c19be58e9e0ef91a2d67f47d892837ad99b689684d5d"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_darwin_amd64.tar.gz"
-      sha256 "0b39b40eb2cff448f3f1fac12cf91da1345ea078832f8c7772370e041cd57d8a"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_darwin_amd64.tar.gz"
+      sha256 "30751fe8d0225ac54d4f4c496b22ab9d25b4e7eb7ed5f49033b59d179a6c4428"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_linux_arm64.tar.gz"
-      sha256 "8e4f0e506d2bd17140388b45cb028c2b3b27626cbbc9575bb731314158f9ea07"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_linux_arm64.tar.gz"
+      sha256 "daf5e6d7949131c0ad305176c20a401bb879666d60e695fa636290d5fbb4bb4f"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.38.1/apogee_0.38.1_linux_amd64.tar.gz"
-      sha256 "cf5fde25192c53d08ee2ad9c364221ec779cf487ab2551904b0581627d06129f"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_linux_amd64.tar.gz"
+      sha256 "f181336a5d7054e7b897f1d06639003fe861d30bb986c85db9241e4e9f3b8fb5"
     end
   end
 
