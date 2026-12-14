@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.39.0"
+  version "0.40.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_darwin_arm64.tar.gz"
-      sha256 "ae1bc37217bd4ae24849c19be58e9e0ef91a2d67f47d892837ad99b689684d5d"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_darwin_arm64.tar.gz"
+      sha256 "f0e564bb8bd66e4ebbdf0337e87b01b495251793db560c6966e37c197c0155ae"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_darwin_amd64.tar.gz"
-      sha256 "30751fe8d0225ac54d4f4c496b22ab9d25b4e7eb7ed5f49033b59d179a6c4428"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_darwin_amd64.tar.gz"
+      sha256 "f227323697233fc8ce35793980fab8356e3052d07fce84ba48c6f6d69bf99ba9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_linux_arm64.tar.gz"
-      sha256 "daf5e6d7949131c0ad305176c20a401bb879666d60e695fa636290d5fbb4bb4f"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_linux_arm64.tar.gz"
+      sha256 "4933d5359c9a171109f982d16ff92a5c0e012fb2c732c24c77ca76e0784614b9"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.39.0/apogee_0.39.0_linux_amd64.tar.gz"
-      sha256 "f181336a5d7054e7b897f1d06639003fe861d30bb986c85db9241e4e9f3b8fb5"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_linux_amd64.tar.gz"
+      sha256 "040abc91618ca75edfe77125e35d9e682290e3147e3e46d4af102c5e283c056d"
     end
   end
 
