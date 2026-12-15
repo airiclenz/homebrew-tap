@@ -3,7 +3,7 @@
 class Capcom < Formula
   desc "Git-native issue tracker and knowledge store for coding agents"
   homepage "https://github.com/airiclenz/capcom"
-  version "0.19.1"
+  version "0.19.2"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -11,23 +11,23 @@ class Capcom < Formula
   # one `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/capcom/releases/download/v0.19.1/capcom_0.19.1_darwin_arm64.tar.gz"
-      sha256 "7fc1ef724b59bf90786cdce7ad265fde39cb30be7fa7fce625369bad3a85682f"
+      url "https://github.com/airiclenz/capcom/releases/download/v0.19.2/capcom_0.19.2_darwin_arm64.tar.gz"
+      sha256 "24be38302e5870fb180625cea28c4b1fa02d866bac04d6f36063bb0cda445a66"
     end
     on_intel do
-      url "https://github.com/airiclenz/capcom/releases/download/v0.19.1/capcom_0.19.1_darwin_amd64.tar.gz"
-      sha256 "7b3755b7ff3664804f7ecd56fbfd10d6b61b61415de9fd51dcea9e7a1efb74f2"
+      url "https://github.com/airiclenz/capcom/releases/download/v0.19.2/capcom_0.19.2_darwin_amd64.tar.gz"
+      sha256 "9b4c82c4e015e75b46cdc60633e1e63e04777e2ac7ee6be65ad16850fbe0c825"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/capcom/releases/download/v0.19.1/capcom_0.19.1_linux_arm64.tar.gz"
-      sha256 "c3755d75500e9635ae45692ac65caeafbe2b4d3bff5c45e720807bc53770faa8"
+      url "https://github.com/airiclenz/capcom/releases/download/v0.19.2/capcom_0.19.2_linux_arm64.tar.gz"
+      sha256 "8ed60ca943407eb888505ec893dbf33ed1ec4b140446144317876fd18db79a86"
     end
     on_intel do
-      url "https://github.com/airiclenz/capcom/releases/download/v0.19.1/capcom_0.19.1_linux_amd64.tar.gz"
-      sha256 "fec1ddd27ab1c9b1a48a6ce48cbeb57cc2a03b35f3c7f495a44f643bface507d"
+      url "https://github.com/airiclenz/capcom/releases/download/v0.19.2/capcom_0.19.2_linux_amd64.tar.gz"
+      sha256 "e67ba212840ded078476eea899ea2257ea9adbad3c025e64888966b48989ef6e"
     end
   end
 
