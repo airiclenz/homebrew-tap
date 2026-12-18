@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.40.0"
+  version "0.41.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_darwin_arm64.tar.gz"
-      sha256 "f0e564bb8bd66e4ebbdf0337e87b01b495251793db560c6966e37c197c0155ae"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_darwin_arm64.tar.gz"
+      sha256 "f418d3012c89a0ec3db178a4b7287697071aef9441f9a3c3f4b60b4ac94c3939"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_darwin_amd64.tar.gz"
-      sha256 "f227323697233fc8ce35793980fab8356e3052d07fce84ba48c6f6d69bf99ba9"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_darwin_amd64.tar.gz"
+      sha256 "47c7e96a10e7dac2a21fcd42887e0245945816db093791cb79bc515b9b80859c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_linux_arm64.tar.gz"
-      sha256 "4933d5359c9a171109f982d16ff92a5c0e012fb2c732c24c77ca76e0784614b9"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_linux_arm64.tar.gz"
+      sha256 "b6b25e5a11c51c2a93fbf23c5ee7bc9110017d99cca4091d2710745b6afb3f25"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.40.0/apogee_0.40.0_linux_amd64.tar.gz"
-      sha256 "040abc91618ca75edfe77125e35d9e682290e3147e3e46d4af102c5e283c056d"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_linux_amd64.tar.gz"
+      sha256 "63a7549c7d1fcc4d64906b072e647aaf1d6f8689740e743e025ac93ad78e75db"
     end
   end
 
