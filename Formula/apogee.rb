@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.41.0"
+  version "0.42.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_darwin_arm64.tar.gz"
-      sha256 "f418d3012c89a0ec3db178a4b7287697071aef9441f9a3c3f4b60b4ac94c3939"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_darwin_arm64.tar.gz"
+      sha256 "0f866dd1bde2ae1144163310776654edba57bce3de8503fe16481d73f9cb677d"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_darwin_amd64.tar.gz"
-      sha256 "47c7e96a10e7dac2a21fcd42887e0245945816db093791cb79bc515b9b80859c"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_darwin_amd64.tar.gz"
+      sha256 "f536f39549d929bbe4df29836268de016d25cba2b499fe6f2d6d9c24254a91e8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_linux_arm64.tar.gz"
-      sha256 "b6b25e5a11c51c2a93fbf23c5ee7bc9110017d99cca4091d2710745b6afb3f25"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_linux_arm64.tar.gz"
+      sha256 "ce5defa5ab6ffcc4c32148da300956ec598c5fae97d4a9c08d6afcd303ea142c"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.41.0/apogee_0.41.0_linux_amd64.tar.gz"
-      sha256 "63a7549c7d1fcc4d64906b072e647aaf1d6f8689740e743e025ac93ad78e75db"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_linux_amd64.tar.gz"
+      sha256 "b03190ef6cf57ecf31ff6bec44716e71160c2c25fb3d323bf3f887de87349f28"
     end
   end
 
