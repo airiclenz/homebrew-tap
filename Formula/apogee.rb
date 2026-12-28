@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.42.0"
+  version "0.42.1"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_darwin_arm64.tar.gz"
-      sha256 "0f866dd1bde2ae1144163310776654edba57bce3de8503fe16481d73f9cb677d"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_darwin_arm64.tar.gz"
+      sha256 "1d347fc94335c2371b7149c54a576683e236a9871646e4a308ada8438d8fc6d6"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_darwin_amd64.tar.gz"
-      sha256 "f536f39549d929bbe4df29836268de016d25cba2b499fe6f2d6d9c24254a91e8"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_darwin_amd64.tar.gz"
+      sha256 "384f14132977dd26485899059e8d959a0bb3631222f21f0d68e9aff568bf5672"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_linux_arm64.tar.gz"
-      sha256 "ce5defa5ab6ffcc4c32148da300956ec598c5fae97d4a9c08d6afcd303ea142c"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_linux_arm64.tar.gz"
+      sha256 "258acd27f5c4ebfb52ce1eedfb3530daa6e741e365ec28a264b104c0ae962184"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.0/apogee_0.42.0_linux_amd64.tar.gz"
-      sha256 "b03190ef6cf57ecf31ff6bec44716e71160c2c25fb3d323bf3f887de87349f28"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_linux_amd64.tar.gz"
+      sha256 "c67a482498686bd597ac842ae000af916ea2fab066c4e931e7d88fc7ac0a9c29"
     end
   end
 
