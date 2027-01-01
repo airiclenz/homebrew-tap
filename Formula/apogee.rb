@@ -3,7 +3,7 @@
 class Apogee < Formula
   desc "Terminal coding agent built for smaller local models, better with bigger ones"
   homepage "https://github.com/airiclenz/apogee"
-  version "0.42.1"
+  version "0.43.0"
   license "MIT"
 
   # Installs the prebuilt binary for this platform rather than compiling, so no Go
@@ -12,23 +12,23 @@ class Apogee < Formula
   # `cmd/release dist` in the project repo.
   on_macos do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_darwin_arm64.tar.gz"
-      sha256 "1d347fc94335c2371b7149c54a576683e236a9871646e4a308ada8438d8fc6d6"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.43.0/apogee_0.43.0_darwin_arm64.tar.gz"
+      sha256 "d9b3a4b61520432771801c73b649cc0b51f0d347d4d7da02c26119be25e86f75"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_darwin_amd64.tar.gz"
-      sha256 "384f14132977dd26485899059e8d959a0bb3631222f21f0d68e9aff568bf5672"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.43.0/apogee_0.43.0_darwin_amd64.tar.gz"
+      sha256 "84f14afea49f761cf8eb1eeee225c38d2222beb6ea10f80a72d07373c12e2e6c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_linux_arm64.tar.gz"
-      sha256 "258acd27f5c4ebfb52ce1eedfb3530daa6e741e365ec28a264b104c0ae962184"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.43.0/apogee_0.43.0_linux_arm64.tar.gz"
+      sha256 "3f3864ee882a7aa8e2b99d3446046c9f9004fd9f80fcd016eb4c1f05092d4992"
     end
     on_intel do
-      url "https://github.com/airiclenz/apogee/releases/download/v0.42.1/apogee_0.42.1_linux_amd64.tar.gz"
-      sha256 "c67a482498686bd597ac842ae000af916ea2fab066c4e931e7d88fc7ac0a9c29"
+      url "https://github.com/airiclenz/apogee/releases/download/v0.43.0/apogee_0.43.0_linux_amd64.tar.gz"
+      sha256 "54fcd2d934414c6a882b08bdbcd410c1d23e814be99e4101ec00764c262c11b3"
     end
   end
 
